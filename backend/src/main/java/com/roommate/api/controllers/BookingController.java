@@ -6,6 +6,8 @@ import com.roommate.api.dto.BookingDtos.CreateBookingRequest;
 import com.roommate.api.dto.BookingDtos.ArriveBookingRequest;
 import com.roommate.api.services.BookingService;
 import jakarta.validation.Valid;
+
+import java.lang.reflect.Array;
 import java.util.List;
 import org.springframework.http.HttpStatus;
 import org.springframework.security.core.annotation.AuthenticationPrincipal;
@@ -56,3 +58,7 @@ public class BookingController {
         return service.confirm(principal.getUsername(), id, request.otp());
     }
 }
+
+
+
+
